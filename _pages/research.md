@@ -12,7 +12,7 @@ nav_order: 2
 
 <h3>Publications and Preprints</h3>
 
-- <b> E. Bersson</b>, K. Hoffman, H. Stapleton, and D. Dunson, "Feature aware covariance estimation[^1], with application to mixtures of chemical exposures", <em>Annals of Applied Statistics</em>, forthcoming. [ [pdf](https://arxiv.org/abs/2504.08220) - [code](https://github.com/betsybersson/featureAwareCovarianceEstimation) ]
+- <b> E. Bersson</b>, K. Hoffman, H. Stapleton, and D. Dunson, "Feature aware covariance estimation[^1], with application to mixtures of chemical exposures", <em>Annals of Applied Statistics</em>, 20(4): 3411-3436, 2026. [ [AOAS](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-20/issue-4/Feature-aware-covariance-estimation-with-application-to-mixtures-of-chemical/10.1214/26-AOAS2277.short) - [pdf](https://arxiv.org/abs/2504.08220) - [code](https://github.com/betsybersson/featureAwareCovarianceEstimation) ]
 
 - M. Anderson, <b>E. Bersson</b>, and T. Broderick, "The curious case of the default settings: Evaluating default performance of variational inference software", <em>preprint</em>, 2026. [ [pdf](https://arxiv.org/abs/2608.01403) ]
 
