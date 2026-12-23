@@ -17,7 +17,7 @@ nav_order: 2
 - M. Anderson, <b>E. Bersson</b>, and T. Broderick, "The curious case of the default settings: Evaluating default performance of variational inference software", <em>preprint</em>, 2026. [ [pdf](https://arxiv.org/abs/2608.01403) ]
 
 - <b> E. Bersson</b>, "Invited book review of `<em>Robust Small Area Estimation: Methods, Theory, Applications, and Open Problems</em>',
-by Jiming Jiang and J. Sunil Rao", <em>Journal of the American Statistical Association</em>, 121(555), 2560, 2026. [ [JASA](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2704879) ]
+by Jiming Jiang and J. Sunil Rao", <em>Journal of the American Statistical Association</em>, 121(555): 2560, 2026. [ [JASA](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2704879) ]
 
 - <b> E. Bersson</b>, "Contributed discussion to '<em>Sparse Bayesian factor analysis when the number of factors is unknown</em>', by Fr&#252;hwirth–Schnatter, S., Hosszejini, D., and Lopes, F. L.". <em>Bayesian Analysis</em>, 20(1): 322:324, 2025. [ [BA](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Sparse-Bayesian-Factor-Analysis-When-the-Number-of-Factors-Is/10.1214/24-BA1423.full) ]
 
